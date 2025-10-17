@@ -6,6 +6,7 @@ import { AppComponent } from './app.component';
 import { HomeComponent } from './home/home.component';
 import { AboutusComponent } from './aboutus/aboutus.component';
 import { NotfoundComponent } from './notfound/notfound.component';
+import { OrdersComponent } from './orders/orders.component';
 
 //path = address
 
@@ -33,6 +34,11 @@ const routes: Routes = [
     component: AboutusComponent,
   },
   {
+    path: 'Orders',             //https://locahost:4200/aboutus
+    component: OrdersComponent,
+   
+  },
+  {
     path:'**',                  //https://localhost:4200/akkkkkagbgggg
     component:NotfoundComponent
   }
@@ -47,7 +53,7 @@ const routes: Routes = [
 //https://loclhost:4200/aboutus ----> aboutus componet
 
 @NgModule({
-  declarations: [AppComponent, HomeComponent, AboutusComponent, NotfoundComponent],
+  declarations: [AppComponent, HomeComponent, AboutusComponent, NotfoundComponent, OrdersComponent],
   imports: [BrowserModule , RouterModule.forRoot(routes)],         //register the routes
   providers: [],
   bootstrap: [AppComponent],
